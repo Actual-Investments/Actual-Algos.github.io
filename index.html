@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actual Algos — Automated FX &amp; CFD signals, delivered to Telegram</title>
+  <meta name="description" content="Actual Algos publishes rules-based trading signals from its own automated bots to Telegram. Flat-fee subscriptions. Educational signals only — not advice, not account management. You trade your own account.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Actual Algos — Automated FX & CFD signals to Telegram">
+  <meta property="og:description" content="Rules-based signals from our automated bots, posted to Telegram. Educational signals only. You trade your own account.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="#hero" aria-label="Actual Algos home">
+        <span class="nav__dot" aria-hidden="true"></span> Actual Algos
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#signals">Signals</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#proof">Proof</a>
+        <a href="#education">Education</a>
+        <a class="btn btn--accent nav__cta" href="#join">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Automated signal feed</p>
+          <h1 class="hero__title">Automated FX &amp; CFD signals, delivered to Telegram.</h1>
+          <p class="hero__sub">
+            Our software runs rules-based strategies and posts every entry, stop, and
+            target to a Telegram feed — automatically. <strong>You trade your own
+            account, your own way.</strong>
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--accent" href="#pricing">See pricing</a>
+            <a class="btn btn--ghost" href="#how">How it works</a>
+          </div>
+          <p class="hero__micro">Educational signals. Not advice. You control your account.</p>
+        </div>
+
+        <!-- Signature: animated Telegram signal-feed mock -->
+        <div class="feed" id="feed" aria-label="Example Telegram signal feed">
+          <div class="feed__card" style="--i:0">
+            <div class="feed__head"><span class="feed__tag feed__tag--open">🟢 NEW SIGNAL</span><span class="feed__bot">Titan FX</span></div>
+            <div class="feed__pair">EURUSD · <span class="feed__buy">BUY</span></div>
+            <div class="feed__rows">
+              <span>Entry <b>1.0842</b></span><span>SL <b>1.0815</b></span><span>TP <b>1.0901</b></span>
+            </div>
+            <div class="feed__foot">Educational signal · not advice · you trade your own account</div>
+          </div>
+          <div class="feed__card" style="--i:1">
+            <div class="feed__head"><span class="feed__tag feed__tag--upd">✏️ UPDATE</span><span class="feed__bot">GBPJPY · SELL</span></div>
+            <div class="feed__rows"><span>SL moved <b>188.40 → 187.95</b> (breakeven)</span></div>
+            <div class="feed__foot">Educational signal · not advice · you trade your own account</div>
+          </div>
+          <div class="feed__card" style="--i:2">
+            <div class="feed__head"><span class="feed__tag feed__tag--close">⬜ CLOSED</span><span class="feed__bot">XAUUSD · BUY</span></div>
+            <div class="feed__rows"><span>Closed @ <b>2418.60</b> <span class="feed__pos">(+62.0)</span></span></div>
+            <div class="feed__foot">Educational signal · not advice · you trade your own account</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HOW IT WORKS ===================== -->
+    <section class="section" id="how">
+      <div class="container">
+        <h2 class="section__title">How it works</h2>
+        <p class="section__lead">Education-first, and built so the decisions stay yours.</p>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">1</span>
+            <h3>Subscribe to a feed</h3>
+            <p>Pick how many of our bots you want signals from. You get invited to the matching private Telegram channels.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <h3>Get the signals automatically</h3>
+            <p>Entries, stop-losses, take-profits, and live updates are posted to Telegram in real time as each trade happens on our software's own account.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <h3>Trade your own account</h3>
+            <p>You decide whether and how to act on each signal, in your own account, with your own risk and your own tools. Turn it off anytime.</p>
+          </li>
+        </ol>
+        <div class="reinforce">
+          <div class="reinforce__card"><h3>⚡ Posted automatically</h3><p>Signals are published by software the moment a trade fires — no manual picks, no delays.</p></div>
+          <div class="reinforce__card"><h3>🛡️ Your account, your control</h3><p>We never touch your funds or place trades for you. We publish a signal; what you do with it is entirely your call.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== THE SIGNALS ===================== -->
+    <section class="section section--alt" id="signals">
+      <div class="container">
+        <h2 class="section__title">The signals</h2>
+        <p class="section__lead">Exactly what lands in your Telegram. The same signal goes to every subscriber — no personalization, no individual advice.</p>
+        <div class="signal-grid">
+          <div class="signal-card">
+            <div class="feed__head"><span class="feed__tag feed__tag--open">🟢 NEW SIGNAL</span><span class="feed__bot">Titan FX</span></div>
+            <div class="feed__pair">EURUSD · <span class="feed__buy">BUY</span></div>
+            <div class="feed__rows"><span>Entry <b>1.0842</b></span><span>SL <b>1.0815</b></span><span>TP <b>1.0901</b></span></div>
+          </div>
+          <div class="signal-card">
+            <div class="feed__head"><span class="feed__tag feed__tag--upd">✏️ UPDATE</span><span class="feed__bot">GBPJPY · SELL</span></div>
+            <div class="feed__rows"><span>SL moved <b>188.40 → 187.95</b> (breakeven)</span></div>
+          </div>
+          <div class="signal-card">
+            <div class="feed__head"><span class="feed__tag feed__tag--close">⬜ CLOSED</span><span class="feed__bot">XAUUSD · BUY</span></div>
+            <div class="feed__rows"><span>Closed @ <b>2418.60</b> <span class="feed__pos">(+62.0)</span></span></div>
+          </div>
+        </div>
+        <p class="note">Signals are standardized and impersonal — identical for everyone, posted in real time, and for education only. They are not a recommendation to you or advice about your account.</p>
+      </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <h2 class="section__title">Pricing</h2>
+        <p class="section__lead">Flat monthly subscription. Choose how many bot feeds you want.</p>
+
+        <div class="toggle" role="group" aria-label="Billing period">
+          <button id="billMonthly" class="toggle__btn is-active" aria-pressed="true">Monthly</button>
+          <button id="billAnnual" class="toggle__btn" aria-pressed="false">Annual <span class="toggle__save">2 months free</span></button>
+        </div>
+
+        <!-- PRICES: change data-monthly / data-annual on each .plan__price below -->
+        <div class="plans">
+          <div class="plan">
+            <h3 class="plan__name">1 Bot</h3>
+            <p class="plan__desc">One bot's signal channel.</p>
+            <p class="plan__price" data-monthly="29" data-annual="290"><span class="plan__amt">$29</span><span class="plan__per">/mo</span></p>
+            <p class="plan__sub"></p>
+            <a class="btn btn--ghost plan__cta" href="#join">Subscribe</a>
+          </div>
+          <div class="plan plan--best">
+            <p class="plan__badge">Best value</p>
+            <h3 class="plan__name">All Bots</h3>
+            <p class="plan__desc">Every current bot — and every future bot we add.</p>
+            <p class="plan__price" data-monthly="79" data-annual="790"><span class="plan__amt">$79</span><span class="plan__per">/mo</span></p>
+            <p class="plan__sub"></p>
+            <a class="btn btn--accent plan__cta" href="#join">Subscribe</a>
+          </div>
+          <div class="plan">
+            <h3 class="plan__name">2 Bots</h3>
+            <p class="plan__desc">Any two bots' signal channels.</p>
+            <p class="plan__price" data-monthly="49" data-annual="490"><span class="plan__amt">$49</span><span class="plan__per">/mo</span></p>
+            <p class="plan__sub"></p>
+            <a class="btn btn--ghost plan__cta" href="#join">Subscribe</a>
+          </div>
+        </div>
+
+        <div class="addon">
+          <div>
+            <h3>Premium Discord <span class="addon__tag">Add-on</span></h3>
+            <p>Community, market chat, and educational explainers of how the bots work. Optional — buy standalone or alongside any tier.</p>
+          </div>
+          <div class="addon__price"><span class="plan__amt">$25</span><span class="plan__per">/mo</span></div>
+        </div>
+
+        <p class="note note--center">Flat subscription. No profit-sharing, no account management, no guarantees. Cancel anytime.</p>
+      </div>
+    </section>
+
+    <!-- ===================== PROOF ===================== -->
+    <section class="section section--alt" id="proof">
+      <div class="container">
+        <h2 class="section__title">Proof &amp; results</h2>
+        <p class="section__lead">We track our bots publicly. Here's exactly what these results are — and what they aren't.</p>
+
+        <div class="proof-card">
+          <div class="proof-card__head">
+            <h3>Myfxbook — real-time, demo (forward-tested)</h3>
+            <span class="badge badge--demo">DEMO / SIMULATED</span>
+          </div>
+          <p>Our bots are tracked in real time on Myfxbook. <strong>These are demo accounts:</strong> they run against live market prices, but no real money is at risk, so the results are <strong>simulated / forward-tested</strong> — not a real-money track record. We have little or no experience trading actual (funded) accounts, and demo results can differ materially from real trading because of fills, slippage, fees, and liquidity.</p>
+          <!-- PLACEHOLDER: MYFXBOOK_URL — currently the public profile of all bots -->
+          <a class="btn btn--ghost" href="https://www.myfxbook.com/members/AnActualBanana" target="_blank" rel="noopener">View the Myfxbook profile</a>
+        </div>
+
+        <!-- CFTC Rule 4.41 disclaimer — shown at equal prominence to any simulated result -->
+        <div class="disc-441" role="note" aria-label="Hypothetical performance disclaimer">
+          HYPOTHETICAL OR SIMULATED PERFORMANCE RESULTS HAVE CERTAIN LIMITATIONS. UNLIKE AN
+          ACTUAL PERFORMANCE RECORD, SIMULATED RESULTS DO NOT REPRESENT ACTUAL TRADING. ALSO,
+          SINCE THE TRADES HAVE NOT BEEN EXECUTED, THE RESULTS MAY HAVE UNDER- OR OVER-
+          COMPENSATED FOR THE IMPACT, IF ANY, OF CERTAIN MARKET FACTORS, SUCH AS LACK OF
+          LIQUIDITY. SIMULATED TRADING PROGRAMS IN GENERAL ARE ALSO SUBJECT TO THE FACT THAT
+          THEY ARE DESIGNED WITH THE BENEFIT OF HINDSIGHT. NO REPRESENTATION IS BEING MADE
+          THAT ANY ACCOUNT WILL OR IS LIKELY TO ACHIEVE PROFIT OR LOSSES SIMILAR TO THOSE SHOWN.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section__title">Education</h2>
+        <p class="section__lead">Learn to use the feed well. General, educational material — never personal advice or "we set it up for you."</p>
+        <div class="edu-grid">
+          <!-- PLACEHOLDER: link these to real explainer pages or articles -->
+          <a class="edu-card" href="education.html">
+            <h3>How to read a signal →</h3>
+            <p>What each field means: pair, direction, entry, stop-loss, take-profit, and updates.</p>
+          </a>
+          <a class="edu-card" href="education.html">
+            <h3>Risk basics →</h3>
+            <p>Position sizing, why every trade can lose, and why no result is guaranteed.</p>
+          </a>
+          <a class="edu-card" href="education.html">
+            <h3>Connecting your own account →</h3>
+            <p>General overview of how people act on signals with their own broker and their own tools.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== JOIN ===================== -->
+    <section class="section section--alt" id="join">
+      <div class="container">
+        <h2 class="section__title">Join</h2>
+        <p class="section__lead">Pick a tier and you'll be invited to the matching Telegram channels.</p>
+
+        <div class="join-actions">
+          <!-- PLACEHOLDER: CHECKOUT_URL — your subscription tool that gates Telegram access -->
+          <a class="btn btn--accent btn--lg" href="#" data-checkout>Subscribe now</a>
+          <form class="notify" onsubmit="return false;" aria-label="Notify me about new bots">
+            <label for="notifyEmail">Get notified about new bots and feeds</label>
+            <div class="notify__row">
+              <input id="notifyEmail" type="email" inputmode="email" placeholder="you@email.com" autocomplete="email">
+              <button class="btn btn--ghost" type="submit" data-notify>Notify me</button>
+            </div>
+            <p class="notify__hint">Placeholder — not wired to a backend yet.</p>
+          </form>
+        </div>
+
+        <!-- Flat refer-a-friend (FLAT reward only; no commission/MLM; nothing tied to a referred user's results) -->
+        <div class="refer">
+          <h3>Refer a friend</h3>
+          <p>Refer a friend — <strong>you both get a month free</strong> when they subscribe. A flat reward for bringing a subscriber, nothing tied to anyone's trading, profits, or deposits.</p>
+          <div class="refer__row">
+            <!-- PLACEHOLDER: REFERRAL_LINK -->
+            <input id="referLink" type="text" value="https://actual-algos.com/?ref=YOURCODE" readonly aria-label="Your referral link">
+            <button class="btn btn--ghost" id="copyRefer" type="button">Copy link</button>
+          </div>
+          <p class="note">If you share our promo copy, please use our pre-approved wording with the required disclaimers — performance claims a referrer makes are treated as ours.</p>
+        </div>
+
+        <p class="disc-short">Educational signals only. Not financial, investment, or trading advice. We do not manage accounts or guarantee results. Trading forex carries substantial risk of loss. You trade your own account at your own risk. Past performance is not indicative of future results.</p>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section__title">Frequently asked questions</h2>
+        <div class="faq">
+          <details><summary>Is this investment advice or account management?</summary><p>No. Actual Algos is software and educational signals. We are not investment advisers or money managers, we don't manage accounts, and we don't give personal advice. The signals are standardized and impersonal — the same for everyone.</p></details>
+          <details><summary>Are the results real?</summary><p>Our bots are tracked in real time on Myfxbook, but on <strong>demo</strong> accounts — real-time but not real money, so they're simulated/forward-tested, not a real-money track record. Any simulated or backtested figure is labeled and shown with the full hypothetical-performance disclaimer. Nothing is guaranteed.</p></details>
+          <details><summary>Do you ever touch my money or trade my account?</summary><p>Never. We publish signals to Telegram. Your money stays in your own account, in your name, and every trade decision is yours.</p></details>
+          <details><summary>How are the signals delivered?</summary><p>Automatically to private Telegram channels — one per bot. Your tier decides which channels you're invited to.</p></details>
+          <details><summary>Can you auto-trade the signals into my account for me?</summary><p><strong>No.</strong> We provide signals only. What you do in your account is your decision, made with your own tools. We do not direct, execute, or auto-copy trades into subscriber accounts.</p></details>
+          <details><summary>Do you guarantee profits?</summary><p>No. Trading carries a real risk of loss and no one can guarantee returns. Only trade with money you can afford to lose.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <span class="footer__brand"><span class="nav__dot" aria-hidden="true"></span> Actual Algos</span>
+        <p class="footer__one">Educational signals only · not financial advice · trading involves substantial risk of loss.</p>
+      </div>
+
+      <div class="disc-441" role="note" aria-label="Hypothetical performance disclaimer">
+        HYPOTHETICAL OR SIMULATED PERFORMANCE RESULTS HAVE CERTAIN LIMITATIONS. UNLIKE AN
+        ACTUAL PERFORMANCE RECORD, SIMULATED RESULTS DO NOT REPRESENT ACTUAL TRADING. ALSO,
+        SINCE THE TRADES HAVE NOT BEEN EXECUTED, THE RESULTS MAY HAVE UNDER- OR OVER-
+        COMPENSATED FOR THE IMPACT, IF ANY, OF CERTAIN MARKET FACTORS, SUCH AS LACK OF
+        LIQUIDITY. SIMULATED TRADING PROGRAMS IN GENERAL ARE ALSO SUBJECT TO THE FACT THAT
+        THEY ARE DESIGNED WITH THE BENEFIT OF HINDSIGHT. NO REPRESENTATION IS BEING MADE
+        THAT ANY ACCOUNT WILL OR IS LIKELY TO ACHIEVE PROFIT OR LOSSES SIMILAR TO THOSE SHOWN.
+      </div>
+
+      <p class="footer__disc">
+        Actual Algos sells access to information generated by automated trading software. We
+        are not a broker, dealer, investment adviser, commodity trading advisor, or financial
+        planner, and are not registered as any of these. Nothing on this site is financial,
+        investment, legal, tax, or trading advice, a recommendation, or a solicitation to buy
+        or sell any security, currency, or derivative. We do not manage money, hold or take
+        custody of funds, or place trades on your behalf. You retain full control of and
+        responsibility for your own account and every decision in it. Signals are standardized
+        and impersonal; we do not provide individualized advice. Third-party services
+        (brokers, prop firms, MetaCopier, Telegram, Myfxbook, payment processors) are
+        independent companies with their own terms. Trading foreign exchange and leveraged
+        products carries a high level of risk and can result in the loss of some or all of your
+        capital. Do not trade with money you cannot afford to lose. Past performance is not
+        indicative of future results.
+      </p>
+
+      <p class="footer__copy">© 2026 Actual Algos</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
